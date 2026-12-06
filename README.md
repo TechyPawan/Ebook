@@ -79,7 +79,7 @@ This is a static site, so any static host works. There is no build command and n
 
 After deploying, put your link here:
 
-`https://YOUR-SITE-URL`
+https://steady-sundae-bc4b22.netlify.app
 
 ## 🗂 Project Structure
 
